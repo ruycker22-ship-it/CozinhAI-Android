@@ -14,7 +14,9 @@ Baixe o APK mais recente em [**Releases**](../../releases/latest).
 
 Requer Android com internet.
 
-## Configuração obrigatória: sua chave da OpenAI
+## Para usar a IA: cadastre sua chave da OpenAI
+
+A chave só é necessária para a análise com IA. Sem ela, você ainda cria, busca e organiza suas receitas normalmente.
 
 A análise com IA usa a **sua** chave da OpenAI, e o custo vai para a sua conta.
 
